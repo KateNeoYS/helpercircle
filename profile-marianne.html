@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Marianne — Filipino helper, seven years with one family, Western and keto cooking | Helper Circle</title>
+  <meta name="description" content="Marianne is a Filipino helper with seven years in one landed household and fourteen years in Singapore. A written letter naming her independence and her honesty with household money, pets on four registrations, and a kitchen that runs to Western, keto, salads and a homemade pizza."/>
+
+  <!-- Profiles kept noindex by convention -->
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet"/>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&display=swap">
+  <link rel="stylesheet" href="styles.css"/>
+
+  <style>
+
+    /* ─── Page container ─── */
+    .profile-page { background: var(--clr-white); }
+    .profile-wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+    /* ─── HERO ─── */
+    .profile-hero { padding: 56px 0 48px; background: var(--clr-white); }
+    .profile-hero-inner { display: flex; gap: 36px; align-items: flex-start; flex-wrap: wrap; }
+
+    .profile-photo {
+      flex: 0 0 180px;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center center;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+
+    .profile-hero-text { flex: 1 1 320px; min-width: 0; }
+    .profile-name {
+      font-family: var(--fd, 'Cormorant Garamond', serif);
+      font-weight: 500;
+      font-size: clamp(2.4rem, 5vw, 3.2rem);
+      letter-spacing: -0.012em;
+      color: var(--clr-text);
+      margin: 0 0 6px;
+      text-wrap: balance;
+      line-height: 1.05;
+    }
+    .profile-descriptor {
+      font-family: var(--fd, 'Cormorant Garamond', serif);
+      font-style: italic;
+      font-size: 1.15rem;
+      color: var(--clr-text-muted);
+      margin: 0 0 18px;
+    }
+
+    .profile-verified-line {
+      font-size: .95rem;
+      color: var(--clr-text-2);
+      line-height: 1.6;
+      margin: 0 0 16px;
+      padding: 14px 0 14px 18px;
+      border-left: 2px solid var(--clr-primary);
+      background: linear-gradient(to right, var(--clr-primary-bg) 0%, transparent 70%);
+      border-radius: 0 4px 4px 0;
+    }
+    .profile-verified-line strong { color: var(--clr-primary); font-weight: 600; }
+
+    .profile-quote {
+      font-family: var(--fd, 'Cormorant Garamond', serif);
+      font-style: italic;
+      font-size: 1.18rem;
+      line-height: 1.55;
+      color: var(--clr-text-2);
+      margin: 24px 0 12px;
+      text-wrap: balance;
+    }
+    .profile-quote-attr { font-size: .85rem; color: var(--clr-text-muted); margin: 0 0 28px; }
+
+    .profile-hero-cta { display: inline-flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .profile-hero-cta-meta { font-size: .87rem; color: var(--clr-text-muted); font-style: italic; }
+
+    /* ─── AT A GLANCE ─── */
+    .profile-glance { padding: 36px 0 12px; background: var(--clr-white); }
+    .profile-section-label {
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--clr-primary);
+      margin: 0 0 14px;
+    }
+    .profile-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .profile-chip {
+      font-size: .88rem;
+      color: var(--clr-text-2);
+      background: var(--clr-cream);
+      border: 1px solid var(--clr-border-warm);
+      padding: 7px 14px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* ─── KEY FACTS GRID ─── */
+    .profile-facts { padding: 36px 0; background: var(--clr-white); }
+    .profile-facts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0;
+      border-top: 1px solid var(--clr-border-warm);
+      border-left: 1px solid var(--clr-border-warm);
+    }
+    .profile-fact {
+      padding: 22px 22px;
+      border-right: 1px solid var(--clr-border-warm);
+      border-bottom: 1px solid var(--clr-border-warm);
+      background: var(--clr-white);
+    }
+    .profile-fact-label {
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--clr-text-muted);
+      margin: 0 0 8px;
+    }
+    .profile-fact-value { font-size: 1rem; line-height: 1.55; color: var(--clr-text); margin: 0; }
+    .profile-fact-value strong { font-weight: 600; }
+    .profile-fact-value em { color: var(--clr-text-muted); font-style: italic; font-size: .9rem; }
+
+    /* ─── NOTES ─── */
+    .profile-notes {
+      padding: 56px 0;
+      background: var(--clr-cream);
+      border-top: 1px solid var(--clr-border-warm);
+    }
+    .profile-notes-hdr {
+      font-family: var(--fd, 'Cormorant Garamond', serif);
+      font-weight: 500;
+      font-size: clamp(1.7rem, 3.5vw, 2.1rem);
+      letter-spacing: -0.008em;
+      color: var(--clr-text);
+      margin: 0 0 8px;
+      text-wrap: balance;
+    }
+    .profile-notes-sub { font-size: .95rem; color: var(--clr-text-muted); margin: 0 0 32px; font-style: italic; }
+    .profile-notes-prose p {
+      font-size: 1.05rem;
+      line-height: 1.75;
+      color: var(--clr-text-2);
+      margin: 0 0 1.1em;
+      text-wrap: pretty;
+    }
+    .profile-notes-prose p:last-child { margin-bottom: 0; }
+
+    .profile-foot { font-style: italic; color: var(--clr-text-muted); font-size: .92rem; margin: 32px 0 0; }
+
+    /* ─── MOBILE ADJUSTMENTS ─── */
+    @media (max-width: 640px) {
+      .profile-hero { padding: 40px 0 36px; }
+      .profile-hero-inner { gap: 24px; justify-content: center; }
+      .profile-photo { flex: 0 0 140px; width: 140px; height: 140px; margin: 0 auto; align-self: center; }
+      .profile-hero-text { text-align: center; }
+      .profile-verified-line { text-align: left; }
+      .profile-hero-cta { display: flex; justify-content: center; }
+      .profile-facts-grid { grid-template-columns: 1fr; }
+      .profile-fact { padding: 20px 18px; }
+    }
+
+    /* ─── COOKING GALLERY ─── */
+    .profile-cooking { background: var(--clr-cream, #FCF7EE); padding: 56px 0 60px; border-top: 1px solid var(--clr-border-warm, #E8DFD0); }
+    .profile-cooking-inner { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    .profile-cooking-hdr { font-family: var(--fd, 'Cormorant Garamond', serif); font-weight: 500; font-size: clamp(1.7rem, 3.5vw, 2.1rem); letter-spacing: -0.008em; color: var(--clr-text, #1F2A24); margin: 0 0 12px; }
+    .profile-cooking-sub { font-size: 1rem; color: var(--clr-text-muted, #5A6661); line-height: 1.65; margin: 0 0 28px; max-width: 60ch; }
+    .profile-cooking-grid { display: grid; grid-template-columns: repeat(3, 1fr); align-items: start; gap: 12px; }
+    .profile-cooking-tile { margin: 0; align-self: start; border-radius: 10px; overflow: hidden; background: #EFE7D8; box-shadow: 0 1px 3px rgba(31,42,36,.08); }
+    .profile-cooking-tile img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; align-self: start; object-fit: cover; object-position: center; }
+    .profile-cooking-grid--two { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    @media (max-width: 560px) {
+      .profile-cooking-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    }
+
+    /* ─── ASK ABOUT FORM ─── */
+    .profile-ask { background: var(--clr-white, #FFFFFF); padding: 56px 0 72px; border-top: 1px solid var(--clr-border-warm, #E8DFD0); }
+    .profile-ask-inner { max-width: 560px; margin: 0 auto; padding: 0 24px; }
+    .profile-ask-kicker { display: inline-block; font-size: .72rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--clr-primary); background: var(--clr-primary-bg); padding: 4px 10px; border-radius: 4px; margin-bottom: 12px; }
+    .profile-ask-h { font-family: var(--fd, 'Cormorant Garamond', serif); font-weight: 500; font-size: clamp(1.7rem, 3.5vw, 2.1rem); letter-spacing: -0.008em; color: var(--clr-text); margin: 0 0 12px; text-wrap: balance; }
+    .profile-ask-sub { font-size: 1rem; color: var(--clr-text-muted); line-height: 1.65; margin: 0 0 28px; }
+    .ask-field { margin-bottom: 16px; }
+    .ask-field label { display: block; font-size: .85rem; font-weight: 600; color: var(--clr-text); margin-bottom: 6px; }
+    .ask-field-opt { font-weight: 400; color: var(--clr-text-muted); font-size: .8rem; }
+    .ask-field input, .ask-field textarea { width: 100%; padding: 11px 13px; font-size: .98rem; font-family: inherit; color: var(--clr-text); background: var(--clr-white, #FFFFFF); border: 1px solid var(--clr-border, #E8E2D4); border-radius: 6px; transition: border-color .15s; }
+    .ask-field input:focus, .ask-field textarea:focus { outline: none; border-color: var(--clr-primary); }
+    .ask-field textarea { resize: vertical; min-height: 80px; }
+    .ask-submit { width: 100%; margin-top: 4px; }
+    .ask-foot-note { font-size: .82rem; color: var(--clr-text-muted); margin: 14px 0 0; line-height: 1.55; }
+    .ask-success, .ask-error { background: var(--clr-primary-bg); border-left: 3px solid var(--clr-primary); padding: 16px 18px; border-radius: 0 8px 8px 0; margin-top: 12px; }
+    .ask-error { background: #FFF0EB; border-left-color: #E8825C; }
+    .ask-success p, .ask-error p { margin: 0; color: var(--clr-text-2); line-height: 1.6; }
+  </style>
+</head>
+<body class="profile-page">
+
+<header class="site-header" id="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-mark" aria-hidden="true"><span class="logo-hc">hc</span></div>
+      <span class="logo-text">Helper<strong>Circle</strong></span>
+    </a>
+    <nav class="site-nav" id="site-nav">
+      <a href="browse.html" class="nav-a">Meet Helpers</a>
+      <a href="refer.html" class="nav-a">Refer a Helper</a>
+      <a href="index.html#how" class="nav-a">How It Works</a>
+      <a href="faq.html" class="nav-a">FAQ</a>
+      <a href="mailto:hello@helpercircle.sg" class="nav-a">Contact</a>
+    </nav>
+    <a href="refer.html" class="btn btn-green btn-sm hdr-cta">Refer a Helper</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="profile-hero">
+  <div class="profile-wrap">
+    <div class="profile-hero-inner">
+
+      <img class="profile-photo" src="images/marianne.jpeg" alt="Marianne" width="180" height="180" loading="eager"/>
+
+      <div class="profile-hero-text">
+        <h1 class="profile-name">Marianne&nbsp;N.</h1>
+        <p class="profile-descriptor">Filipino &middot; 43 &middot; Western cooking, household &amp;&nbsp;pets</p>
+
+        <p class="profile-verified-line">
+          <strong>Seven years with one&nbsp;family</strong>, October&nbsp;2017 to November&nbsp;2024, in a landed&nbsp;house. Fourteen years in Singapore&nbsp;altogether, a written letter from the family she worked for after&nbsp;that, and a kitchen that runs to&nbsp;Western, keto and a homemade&nbsp;pizza.
+        </p>
+
+        <blockquote class="profile-quote">Once she understood the schedule and needs of our&nbsp;family, she did not need further instructions to keep things running&nbsp;smoothly.</blockquote>
+        <p class="profile-quote-attr">&mdash; her employer of 2025 and&nbsp;2026</p>
+
+        <div class="profile-hero-cta">
+          <a href="#ask" class="btn btn-green">Ask about Marianne</a>
+          <span class="profile-hero-cta-meta">Available to transfer&nbsp;now</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="profile-trust">
+  <div class="profile-wrap">
+    <p class="profile-section-label">Trust signals</p>
+    <div class="psig psig--rec">
+      <span class="tsig tsig--rec"><span class="tsig-mark" aria-hidden="true">&#127942;</span> Employer Recommended</span>
+      <ul class="psig-list">
+        <li><strong>A written letter of recommendation</strong> from the family she worked for from May&nbsp;2025 to June&nbsp;2026, quoted in full&nbsp;below</li>
+        <li><strong>Seven years and one month with one&nbsp;household</strong>, October&nbsp;2017 to November&nbsp;2024, on a single unbroken&nbsp;registration &mdash; a landed&nbsp;house, registered for&nbsp;cooking, general&nbsp;household, the family&rsquo;s pets and the care of a&nbsp;child</li>
+        <li><strong>Fourteen years in&nbsp;Singapore</strong>, since April&nbsp;2012, with a second placement of nearly three years and a third of exactly&nbsp;two</li>
+        <li><strong>Trusted with the household&nbsp;money</strong> &mdash; &ldquo;she is honest in handling household money and marketing&nbsp;expenses&rdquo;</li>
+        <li><strong>We have gone through her employment record&nbsp;ourselves</strong> and spoken with her about each of her&nbsp;households</li>
+      </ul>
+      <p class="psig-note">Our strongest trust&nbsp;signal &mdash; a family who has lived with her&nbsp;work, putting it in&nbsp;writing. The letter is available to families proceeding&nbsp;seriously.</p>
+    </div>
+  </div>
+</section>
+
+<section class="profile-glance">
+  <div class="profile-wrap">
+    <p class="profile-section-label">At a glance</p>
+    <div class="profile-chips">
+      <span class="profile-chip">Seven years, one&nbsp;family</span>
+      <span class="profile-chip">Fourteen years in&nbsp;Singapore</span>
+      <span class="profile-chip">Western &amp; keto&nbsp;cooking</span>
+      <span class="profile-chip">Nine dishes of her&nbsp;own</span>
+      <span class="profile-chip">Pets on four&nbsp;registrations</span>
+      <span class="profile-chip">Works&nbsp;independently</span>
+    </div>
+  </div>
+</section>
+
+<section class="profile-facts">
+  <div class="profile-wrap">
+    <p class="profile-section-label">The essentials</p>
+    <div class="profile-facts-grid">
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">Available from</p>
+        <p class="profile-fact-value"><strong>Now.</strong> The family she is with are&nbsp;relocating, and she is free to transfer&nbsp;immediately. Transfer within&nbsp;Singapore.</p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">Seven years, one family</p>
+        <p class="profile-fact-value"><strong>October&nbsp;2017 to November&nbsp;2024</strong> &mdash; a household of&nbsp;five in a landed&nbsp;house, on one unbroken&nbsp;registration. The cooking, the&nbsp;household, the&nbsp;pets and a&nbsp;child, for seven&nbsp;years. The longest single thing on her&nbsp;record, by a long&nbsp;way.</p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">Where she is now</p>
+        <p class="profile-fact-value">Since June&nbsp;2026 &mdash; a family of&nbsp;five in a landed&nbsp;house, with children of&nbsp;ten, fifteen and&nbsp;eighteen. Registered for&nbsp;cooking, general&nbsp;household, pets and the care of a&nbsp;child.</p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">Why she is available</p>
+        <p class="profile-fact-value">The family are&nbsp;relocating and moving to a smaller&nbsp;house, and the children are old enough not to need a helper any&nbsp;more. <strong>Nothing to do with her&nbsp;work.</strong></p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">Fourteen years in Singapore</p>
+        <p class="profile-fact-value">Since April&nbsp;2012. Beyond the seven-year&nbsp;placement there is one of nearly three&nbsp;years from&nbsp;2012 and one of exactly two from&nbsp;2015 &mdash; most of her career in long&nbsp;stays.</p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">Cooking</p>
+        <p class="profile-fact-value">&ldquo;A wide repertoire of&nbsp;dishes, especially&nbsp;western, including recipes catering to keto&nbsp;diets.&rdquo; Her own photographs run from a homemade pizza and chicken alfredo to quinoa and spinach&nbsp;salads, waffles and a kimchi&nbsp;stew &mdash; further down this&nbsp;page.</p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">Working independently</p>
+        <p class="profile-fact-value">The theme of her&nbsp;letter. While the family were away she checked the&nbsp;repainting&nbsp;herself, kept them&nbsp;updated and called the painters back for the&nbsp;touch-ups. <strong>&ldquo;A household where independence is&nbsp;valued&rdquo;</strong> is where her employer thought she would do&nbsp;best.</p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">Pets</p>
+        <p class="profile-fact-value">On four of her&nbsp;registrations, including the full seven&nbsp;years and the household she is in&nbsp;now. Animals in the house are ordinary to&nbsp;her.</p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">The school run</p>
+        <p class="profile-fact-value">&ldquo;Not once was she late in picking up or sending my son to&nbsp;school.&rdquo; Her employer chose to put that in&nbsp;writing, which tells you what it was&nbsp;worth to&nbsp;them.</p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">Best fit</p>
+        <p class="profile-fact-value">A household that would rather set out what it wants once and let her get on with&nbsp;it &mdash; ideally a larger&nbsp;house, with pets, and a family who care what comes out of the&nbsp;kitchen. Seven years in one home is the evidence that she&nbsp;stays.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="profile-notes">
+  <div class="profile-wrap">
+    <h2 class="profile-notes-hdr">Notes from her&nbsp;employer</h2>
+    <p class="profile-notes-sub">From the family she worked for between May&nbsp;2025 and June&nbsp;2026. We hold the&nbsp;letter.</p>
+
+    <div class="profile-notes-prose">
+      <p>&ldquo;Marianne has been working for our family since May&nbsp;2025. When she first joined&nbsp;us, we were repainting the house and&nbsp;travelling. <strong>Marianne took the initiative to check the painting during our&nbsp;absence, update us and contact the painting company to do repairs and&nbsp;touch-ups.</strong> She is also highly&nbsp;independent, once she understood the schedule and needs of our&nbsp;family, she did not need further instructions to keep things running&nbsp;smoothly.&rdquo;</p>
+
+      <p>&ldquo;Marianne is also a person of&nbsp;integrity. <strong>She is honest in handling household money and marketing&nbsp;expenses.</strong> Her time management is good as&nbsp;well, not once was she late in picking up or sending my son to&nbsp;school. She has a wide repertoire of&nbsp;dishes, especially&nbsp;western, including recipes catering to keto&nbsp;diets.&rdquo;</p>
+
+      <p>&ldquo;I am confident that she will do well in a household where independence is valued and expectations set out and communicated&nbsp;clearly.&rdquo;</p>
+    </div>
+
+    <p class="profile-foot">The letter carries the writer&rsquo;s&nbsp;name. We pass that on only to families proceeding&nbsp;seriously, and with her&nbsp;consent.</p>
+
+  </div>
+</section>
+
+<section class="profile-notes">
+  <div class="profile-wrap">
+    <h2 class="profile-notes-hdr">Her record</h2>
+    <p class="profile-notes-sub">In Singapore since April&nbsp;2012. Eight&nbsp;registrations, in&nbsp;full.</p>
+
+    <div class="profile-notes-prose">
+      <p><strong>April to May&nbsp;2012.</strong> Her first Singapore&nbsp;household, two&nbsp;weeks, in a landed&nbsp;house.</p>
+
+      <p><strong>May&nbsp;2012 to April&nbsp;2015 &mdash; nearly three&nbsp;years.</strong> A household of&nbsp;five in a three-room&nbsp;flat.</p>
+
+      <p><strong>April to October&nbsp;2015 &mdash; six&nbsp;months.</strong> A household of&nbsp;three in a landed&nbsp;house.</p>
+
+      <p><strong>October&nbsp;2015 to October&nbsp;2017 &mdash; two years to the&nbsp;day.</strong> A household of&nbsp;five in a private&nbsp;apartment.</p>
+
+      <p><strong>October&nbsp;2017 to November&nbsp;2024 &mdash; seven years and one&nbsp;month.</strong> A household of&nbsp;five in a landed&nbsp;house, registered for&nbsp;cooking, general&nbsp;household, the family&rsquo;s&nbsp;pets and the care of a&nbsp;child. One unbroken&nbsp;registration for the whole of&nbsp;it. <strong>This is the fact to weigh above the&nbsp;others.</strong></p>
+
+      <p><strong>November&nbsp;2024 to February&nbsp;2025 &mdash; three&nbsp;months.</strong> A household of&nbsp;four in a private&nbsp;apartment. Short, and on her&nbsp;record; she will talk it through with&nbsp;you.</p>
+
+      <p><strong>May&nbsp;2025 to June&nbsp;2026 &mdash; thirteen&nbsp;months.</strong> A household of&nbsp;three in a five-room&nbsp;flat, with a son at&nbsp;school and the family&rsquo;s&nbsp;pets. <strong>The letter above is&nbsp;theirs.</strong></p>
+
+      <p><strong>June&nbsp;2026 to&nbsp;now.</strong> A family of&nbsp;five in a landed&nbsp;house, with children of&nbsp;ten, fifteen and&nbsp;eighteen. They are&nbsp;relocating and moving somewhere&nbsp;smaller, and the children have outgrown the&nbsp;need.</p>
+
+      <p><strong>Where she&rsquo;d suit&nbsp;next.</strong> A family who will tell her what they want and then leave her to&nbsp;it. Seven years in one&nbsp;household, fourteen in&nbsp;Singapore, pets throughout, a letter that names her honesty with the housekeeping money by&nbsp;name, and a kitchen that covers Western&nbsp;cooking, keto and a good deal&nbsp;besides.</p>
+    </div>
+
+    <p class="profile-foot">Her employment record and her full work history are available to interested&nbsp;families, with her&nbsp;consent.</p>
+
+  </div>
+</section>
+
+<section class="profile-cooking">
+  <div class="profile-cooking-inner">
+    <h2 class="profile-cooking-hdr">From her kitchen.</h2>
+    <p class="profile-cooking-sub">Her own&nbsp;photographs, from the households she has cooked&nbsp;for.</p>
+    <div class="profile-cooking-grid">
+      <figure class="profile-cooking-tile"><img src="images/marianne-food-1.jpeg" alt="A homemade pizza with ham, black olives and mozzarella, ready for the oven" width="720" height="720" loading="lazy"/></figure>
+      <figure class="profile-cooking-tile"><img src="images/marianne-food-2.jpeg" alt="Grilled chicken with fusilli in a cream sauce and a roast portobello mushroom" width="720" height="720" loading="lazy"/></figure>
+      <figure class="profile-cooking-tile"><img src="images/marianne-food-3.jpeg" alt="Pan-seared fish fillets finished with butter and cracked pepper" width="720" height="720" loading="lazy"/></figure>
+      <figure class="profile-cooking-tile"><img src="images/marianne-food-4.jpeg" alt="Spinach salad with chicken, avocado, cranberries and nuts, with a dressing on the side" width="720" height="720" loading="lazy"/></figure>
+      <figure class="profile-cooking-tile"><img src="images/marianne-food-5.jpeg" alt="Quinoa and chickpea salad with tomato, carrot, almonds and coriander" width="720" height="720" loading="lazy"/></figure>
+      <figure class="profile-cooking-tile"><img src="images/marianne-food-6.jpeg" alt="Caesar salad with chicken, croutons and dressing" width="720" height="720" loading="lazy"/></figure>
+      <figure class="profile-cooking-tile"><img src="images/marianne-food-7.jpeg" alt="Seven waffles cooking in a stovetop waffle pan" width="720" height="720" loading="lazy"/></figure>
+      <figure class="profile-cooking-tile"><img src="images/marianne-food-8.jpeg" alt="Glass noodles with pork and vegetables, with spring rolls alongside" width="720" height="720" loading="lazy"/></figure>
+      <figure class="profile-cooking-tile"><img src="images/marianne-food-9.jpeg" alt="A kimchi stew with cabbage, mushrooms and sesame seeds" width="720" height="720" loading="lazy"/></figure>
+    </div>
+  </div>
+</section>
+
+<section class="profile-ask" id="ask">
+  <div class="profile-ask-inner">
+    <span class="profile-ask-kicker">Interested?</span>
+    <h2 class="profile-ask-h">Ask about Marianne</h2>
+    <p class="profile-ask-sub">Tell us a little about your household and we&rsquo;ll be in touch within 1&ndash;2 business&nbsp;days. We&rsquo;ll only move forward if it feels like a genuine&nbsp;fit.</p>
+    <form id="form-ask" action="https://formspree.io/f/mredjvwg" method="POST">
+      <input type="hidden" name="helper-name" value="Marianne N."/>
+      <input type="hidden" name="_subject" value="Helper Circle — Interest in Marianne N."/>
+      <div class="ask-field"><label for="ask-name">Your name</label><input type="text" id="ask-name" name="name" required placeholder="Jane Tan" autocomplete="name"/></div>
+      <div class="ask-field"><label for="ask-email">Email</label><input type="email" id="ask-email" name="email" required placeholder="you@email.com" autocomplete="email"/></div>
+      <div class="ask-field"><label for="ask-phone">Phone <span class="ask-field-opt">(optional, but helps)</span></label><input type="tel" id="ask-phone" name="phone" placeholder="+65 9123 4567" autocomplete="tel"/></div>
+      <div class="ask-field"><label for="ask-household">Briefly, your household</label><textarea id="ask-household" name="household" rows="3" required placeholder="Who lives at home, how old the children are, what a typical day looks like&hellip;"></textarea></div>
+      <div class="ask-field"><label for="ask-why">Why Marianne? <span class="ask-field-opt">(optional)</span></label><textarea id="ask-why" name="why" rows="2" placeholder="What stood out, what you&rsquo;re hoping for&hellip;"></textarea></div>
+      <button type="submit" class="btn btn-green ask-submit">Send to Helper Circle</button>
+      <p class="ask-foot-note">We read every message personally. If Marianne seems like a fit for your household, we&rsquo;ll set up a short call to talk through the next&nbsp;step.</p>
+      <div class="ask-success" hidden><p>Thank you. We&rsquo;ve received your note and will be in touch within 1&ndash;2 business&nbsp;days.</p></div>
+      <div class="ask-error" hidden><p>Something didn&rsquo;t go through. Please try again, or email <a href="mailto:hello@helpercircle.sg">hello@helpercircle.sg</a>&nbsp;directly.</p></div>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-inner">
+      <p class="footer-heart">Started by a Singapore family who knew there had to be a better&nbsp;way.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="browse.html">Meet Helpers</a><span class="footer-nav-sep">·</span>
+        <a href="refer.html">Refer a Helper</a><span class="footer-nav-sep">·</span>
+        <a href="index.html#how">How It Works</a><span class="footer-nav-sep">·</span>
+        <a href="faq.html">FAQ</a><span class="footer-nav-sep">·</span>
+        <a href="mailto:hello@helpercircle.sg">Contact</a>
+      </nav>
+      <p class="footer-aside"><a href="for-families.html">For families saying goodbye to a helper &rarr;</a></p>
+      <div class="footer-legal-strip"><span>© <span id="year"></span> Helper Circle · Singapore</span><span class="footer-nav-sep">·</span><a href="mailto:hello@helpercircle.sg">hello@helpercircle.sg</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+(function () {
+  var form = document.getElementById('form-ask'); if (!form) return;
+  var submitBtn = form.querySelector('button[type="submit"]'), successEl = form.querySelector('.ask-success'),
+      errorEl = form.querySelector('.ask-error'), fields = form.querySelectorAll('.ask-field'), noteEl = form.querySelector('.ask-foot-note');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (submitBtn) { submitBtn.disabled = true; submitBtn.dataset.originalText = submitBtn.textContent; submitBtn.textContent = 'Sending…'; }
+    if (errorEl) errorEl.hidden = true;
+    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+      .then(function (res) { if (res.ok) { fields.forEach(function (f){f.style.display='none';}); if(submitBtn)submitBtn.style.display='none'; if(noteEl)noteEl.style.display='none'; if(successEl)successEl.hidden=false; } else { throw new Error('fail'); } })
+      .catch(function () { if(errorEl)errorEl.hidden=false; if(submitBtn){submitBtn.disabled=false;submitBtn.textContent=submitBtn.dataset.originalText||'Send to Helper Circle';} });
+  });
+})();
+</script>
+<script>var y=document.getElementById('year');if(y){y.textContent=new Date().getFullYear();}</script>
+</body>
+</html>

@@ -34,6 +34,30 @@
    ════════════════════════════════════════════════════════════ */
 window.HELPERS = [
   {
+    id: "htoohtoo",
+    name: "Htoo Htoo",
+    initial: "",
+    status: "available",
+    statusLabel: "Transfer &middot; end December&nbsp;2026",
+    availFrom: "2026-12-28",
+    line: "Myanmar &middot; 24 &middot; Housework, cooking &amp;&nbsp;marketing",
+    summary: "Her employer vouches for her housework and her attitude \u2014 the cleanliness standard, the initiative, the way she takes correction. Myanmar and simple Chinese cooking, the marketing done herself, good English and two years of university behind her.",
+    referredBy: "Recommended by the family she is with now",
+    signal: "referred",
+    quote: "She will take initiative and find things to do instead of waiting for instructions.",
+    quoteCite: "Her employer, December 2026",
+    nationality: "Myanmar",
+    yearsSG: "Since June 2026",
+    bestFit: "A household of up to five that wants the house kept properly and the cooking and marketing taken on, with school-age children or none at all. Early in her career, and works without being chased",
+    strengths: ["Works without being told", "Cleanliness standard", "Marketing on her own"],
+    skills: ["Housekeeping", "Cooking", "Marketing"],
+    age: 24,
+    salary: "",
+    availability: "transfer",
+    photo: "images/htoohtoo.jpeg",
+    profile: "profile-htoohtoo.html"
+  },
+  {
     id: "mercy",
     name: "Mercy",
     initial: "",

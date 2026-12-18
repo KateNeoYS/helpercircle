@@ -34,6 +34,30 @@
    ════════════════════════════════════════════════════════════ */
 window.HELPERS = [
   {
+    id: "hnin",
+    name: "Hnin Pwint Phyu",
+    initial: "",
+    status: "available",
+    statusLabel: "Hire from overseas &middot; available&nbsp;now",
+    availFrom: "2026-12-18",
+    line: "Myanmar &middot; 37 &middot; Children, cooking &amp;&nbsp;household",
+    summary: "Four years and one month, two contracts, both carried to their end \u2014 August 2022 to September 2026. Children from three to twelve, the whole of the housework, Chinese cooking, and both English and Chinese spoken.",
+    referredBy: "",
+    signal: "completed",
+    quote: "",
+    quoteCite: "",
+    nationality: "Myanmar",
+    yearsSG: "Four years of domestic work",
+    bestFit: "A family who want the house and the cooking taken on alongside the children \u2014 a toddler, school-age children, or both. A Mandarin-speaking household would get more out of her than most",
+    strengths: ["Two contracts, both completed", "Children, three to twelve", "English &amp; Chinese"],
+    skills: ["Child Care", "Cooking", "Housekeeping"],
+    age: 37,
+    salary: "",
+    availability: "overseas",
+    photo: "images/hnin.jpeg",
+    profile: "profile-hnin.html"
+  },
+  {
     id: "htoohtoo",
     name: "Htoo Htoo",
     initial: "",

@@ -34,6 +34,30 @@
    ════════════════════════════════════════════════════════════ */
 window.HELPERS = [
   {
+    id: "thanthan",
+    name: "Than Than",
+    initial: "",
+    status: "available",
+    statusLabel: "Available now &middot; currently in Johor&nbsp;Bahru",
+    availFrom: "2026-12-19",
+    line: "Myanmar &middot; 28 &middot; Cooking, children, household &amp;&nbsp;dogs",
+    summary: "Two years with one Singapore family, December 2024 to December 2026, served to the end \u2014 and that employer will take your call. Four or five dishes cooked fresh every day, two primary-school children fetched home by bus, and three dogs walked three times each.",
+    referredBy: "Her employer of two years will take a reference&nbsp;call",
+    signal: "referred",
+    quote: "",
+    quoteCite: "",
+    nationality: "Myanmar",
+    yearsSG: "Dec 2024 to Dec 2026",
+    bestFit: "A family who want real cooking every day and children collected from school \u2014 primary-age or older. A dog is no trouble, but three dogs and two young children together is the combination she has just left",
+    strengths: ["Two years, one family", "Four or five dishes a day", "Three dogs, nine walks a day"],
+    skills: ["Cooking", "Child Care", "Housekeeping", "Pets"],
+    age: 28,
+    salary: "",
+    availability: "overseas",
+    photo: "images/thanthan.jpeg",
+    profile: "profile-thanthan.html"
+  },
+  {
     id: "jannet",
     name: "Jannet",
     initial: "",

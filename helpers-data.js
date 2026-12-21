@@ -34,6 +34,30 @@
    ════════════════════════════════════════════════════════════ */
 window.HELPERS = [
   {
+    id: "maria",
+    name: "Maria",
+    initial: "D.",
+    status: "available",
+    statusLabel: "Transfer &middot; 15 February&nbsp;2027",
+    availFrom: "2027-02-15",
+    line: "Filipino &middot; 48 &middot; Babies, children, four cuisines &amp;&nbsp;household",
+    summary: "Twenty years in Singapore, almost all of it with expatriate families \u2014 five and a half of those years with one British household. Babies taken from one month, three months, six months, eight months; the school run, the lunchboxes, the playdates. Her current family will take your call.",
+    referredBy: "The family she is with now will take a reference&nbsp;call",
+    signal: "referred",
+    quote: "",
+    quoteCite: "",
+    nationality: "Filipino",
+    yearsSG: "Since March 2006",
+    bestFit: "An expatriate family with a baby or small children, who want the cooking, the school run and the week\u2019s arrangements taken off their hands. Twenty years of exactly that, five and a half of them in one home",
+    strengths: ["Twenty years in Singapore", "Babies from one month", "French, Western, Indian &amp; Chinese"],
+    skills: ["Infant Care", "Child Care", "Cooking", "Housekeeping", "Pets"],
+    age: 48,
+    salary: "",
+    availability: "transfer",
+    photo: "images/maria.jpeg",
+    profile: "profile-maria.html"
+  },
+  {
     id: "thanthan",
     name: "Than Than",
     initial: "",

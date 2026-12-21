@@ -1617,8 +1617,8 @@ window.HELPERS = [
     name: "Evangelyn",
     initial: "",
     status: "available",
-    statusLabel: "Available January&nbsp;2027",    // match order, higher = more recent (shows leftmost)
-    availFrom: "2027-01-01",
+    statusLabel: "Available February&nbsp;2027",    // match order, higher = more recent (shows leftmost)
+    availFrom: "2027-02-01",
     line: "Filipino &middot; 52 &middot; Childcare, cooking &amp;&nbsp;household",
     summary: "Nine and a half years with one Singapore family, looking after their son from the age of one until he was&nbsp;eleven &mdash; and recommended by that family&nbsp;directly. Fourteen years as a helper in&nbsp;all, four of them in Bahrain, with Filipino and Western cooking from&nbsp;scratch.",
     referredBy: "Recommended by Nikki, her employer of nine and a half&nbsp;years",

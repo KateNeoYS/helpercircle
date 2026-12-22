@@ -34,6 +34,30 @@
    ════════════════════════════════════════════════════════════ */
 window.HELPERS = [
   {
+    id: "cheryl",
+    name: "Cheryl",
+    initial: "",
+    status: "available",
+    statusLabel: "Available&nbsp;now",
+    availFrom: "2026-12-22",
+    line: "Filipino &middot; 34 &middot; Elderly care, household &amp;&nbsp;cooking",
+    summary: "Three years and eight months with one Singapore household, on a single unbroken registration \u2014 recommended in writing by that employer, who will also take a call. She nursed an elderly gentleman at home through a terminal illness: tube feeding, his medicines, and the wheelchair when walking became too much. Six years in Singapore, and a six-bedroom house run single-handed before this one.",
+    referredBy: "Her employer of nearly four years, in a signed letter &mdash; and she will take a&nbsp;call",
+    signal: "referred",
+    quote: "She can be recommended as an experienced domestic worker with a pleasant&nbsp;personality.",
+    quoteCite: "Margaret, her employer of nearly four&nbsp;years",
+    nationality: "Filipino",
+    yearsSG: "Since December 2020",
+    bestFit: "A household with an elderly parent at home, where the medicines and the daily care matter as much as the housework. Equally a family with children or a baby, or a big house to keep properly \u2014 both of which she has also run",
+    strengths: ["Nearly four years, one household", "Elderly care on her record", "Tube feeding &amp; medicines"],
+    skills: ["Elderly Care", "Child Care", "Cooking", "Housekeeping", "Pets"],
+    age: 34,
+    salary: "",
+    availability: "transfer",
+    photo: "images/cheryl.jpeg",
+    profile: "profile-cheryl.html"
+  },
+  {
     id: "mel",
     name: "Mel",
     initial: "",

@@ -34,6 +34,30 @@
    ════════════════════════════════════════════════════════════ */
 window.HELPERS = [
   {
+    id: "lorelie",
+    name: "Lorelie",
+    initial: "",
+    status: "available",
+    statusLabel: "Transfer &middot; 20 January&nbsp;2027",
+    availFrom: "2027-01-20",
+    line: "Filipino &middot; 52 &middot; Cooking, baking &amp; the whole&nbsp;household",
+    summary: "Thirteen years and eight months with the same employer \u2014 first his family of four, then his household alone. Sixteen years in Singapore. He calls her a very capable cook indeed: French, Italian, British, Greek, Turkish and Middle Eastern, and she bakes bread every other day. A three-storey landed house with guests staying over much of the time, run on her own judgement. Asked what she could improve on, he answered \u201cNone.\u201d",
+    referredBy: "Her employer of thirteen years, who recommends her wholeheartedly",
+    signal: "referred",
+    quote: "Lorelie is fantastic, and anyone who hires her will be very&nbsp;fortunate.",
+    quoteCite: "Paul, her employer of thirteen&nbsp;years",
+    nationality: "Filipino",
+    yearsSG: "Since March 2010",
+    bestFit: "A household that cares what comes out of the kitchen \u2014 expatriate or local, with school-age children or none at all. She has run a family of four and a home of one, and thirteen years in the same place says what kind of person she is to live with",
+    strengths: ["Thirteen years, one employer", "European &amp; Mediterranean cooking", "Bakes bread every other day"],
+    skills: ["Cooking", "Housekeeping", "Child Care"],
+    age: 52,
+    salary: "",
+    availability: "transfer",
+    photo: "images/lorelie.jpeg",
+    profile: "profile-lorelie.html"
+  },
+  {
     id: "cheryl",
     name: "Cheryl",
     initial: "",

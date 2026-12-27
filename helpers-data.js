@@ -34,6 +34,30 @@
    ════════════════════════════════════════════════════════════ */
 window.HELPERS = [
   {
+    id: "lalthangpuii",
+    name: "Lalthangpuii",
+    initial: "",
+    status: "available",
+    statusLabel: "Transfer &middot; early January&nbsp;2027",
+    availFrom: "2027-01-05",
+    line: "Indian &middot; 40 &middot; Household, Chinese home cooking &amp;&nbsp;pets",
+    summary: "Nearly three years with the family she is with now \u2014 a two-year contract served in full and then renewed. Chinese home cooking rather than Indian: ABC soup, herbal soups, steamed fish, fried rice and noodles. A rabbit and a parrot looked after daily, and three months caring for two grandparents recovering from surgery. From Mizoram, in north-east India.",
+    referredBy: "",
+    signal: "completed",
+    quote: "",
+    quoteCite: "",
+    nationality: "Indian",
+    yearsSG: "Since November 2015",
+    bestFit: "A household that wants Chinese home cooking and the house kept properly, with school-age children rather than babies, and pets of any kind. An elderly parent is within her reach, though not as the whole of the job. Not a family who want Indian cooking",
+    strengths: ["Contract served and renewed", "Chinese home cooking", "A rabbit and a parrot"],
+    skills: ["Housekeeping", "Cooking", "Child Care", "Pets"],
+    age: 40,
+    salary: "",
+    availability: "transfer",
+    photo: "images/lalthangpuii.jpeg",
+    profile: "profile-lalthangpuii.html"
+  },
+  {
     id: "sulis",
     name: "Sulis",
     initial: "T.",

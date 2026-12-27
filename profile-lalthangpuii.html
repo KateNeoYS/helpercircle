@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Lalthangpuii &mdash; Helper Circle</title>
+  <meta name="description" content="Lalthangpuii, Indian, 40. Nearly three years with one Singapore family — a two-year contract served in full and renewed. Chinese home cooking, pets, and three months of elderly care. Transfer early January 2027."/>
+
+  <!-- Profiles kept noindex by convention -->
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet"/>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&display=swap">
+  <link rel="stylesheet" href="styles.css"/>
+
+  <style>
+
+    /* ─── Page container ─── */
+    .profile-page { background: var(--clr-white); }
+    .profile-wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+    /* ─── HERO ─── */
+    .profile-hero { padding: 56px 0 48px; background: var(--clr-white); }
+    .profile-hero-inner { display: flex; gap: 36px; align-items: flex-start; flex-wrap: wrap; }
+
+    .profile-photo {
+      flex: 0 0 180px;
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center center;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+
+    .profile-hero-text { flex: 1 1 320px; min-width: 0; }
+    .profile-name {
+      font-family: var(--fd, 'Cormorant Garamond', serif);
+      font-weight: 500;
+      font-size: clamp(2.4rem, 5vw, 3.2rem);
+      letter-spacing: -0.012em;
+      color: var(--clr-text);
+      margin: 0 0 6px;
+      text-wrap: balance;
+      line-height: 1.05;
+    }
+    .profile-descriptor {
+      font-family: var(--fd, 'Cormorant Garamond', serif);
+      font-style: italic;
+      font-size: 1.15rem;
+      color: var(--clr-text-muted);
+      margin: 0 0 18px;
+    }
+
+    .profile-verified-line {
+      font-size: .95rem;
+      color: var(--clr-text-2);
+      line-height: 1.6;
+      margin: 0 0 16px;
+      padding: 14px 0 14px 18px;
+      border-left: 2px solid var(--clr-primary);
+      background: linear-gradient(to right, var(--clr-primary-bg) 0%, transparent 70%);
+      border-radius: 0 4px 4px 0;
+    }
+    .profile-verified-line strong { color: var(--clr-primary); font-weight: 600; }
+
+    .profile-quote {
+      font-family: var(--fd, 'Cormorant Garamond', serif);
+      font-style: italic;
+      font-size: 1.18rem;
+      line-height: 1.55;
+      color: var(--clr-text-2);
+      margin: 24px 0 12px;
+      text-wrap: balance;
+    }
+    .profile-quote-attr { font-size: .85rem; color: var(--clr-text-muted); margin: 0 0 28px; }
+
+    .profile-hero-cta { display: inline-flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+    .profile-hero-cta-meta { font-size: .87rem; color: var(--clr-text-muted); font-style: italic; }
+
+    /* ─── AT A GLANCE ─── */
+    .profile-glance { padding: 36px 0 12px; background: var(--clr-white); }
+    .profile-section-label {
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--clr-primary);
+      margin: 0 0 14px;
+    }
+    .profile-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .profile-chip {
+      font-size: .88rem;
+      color: var(--clr-text-2);
+      background: var(--clr-cream);
+      border: 1px solid var(--clr-border-warm);
+      padding: 7px 14px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    /* ─── KEY FACTS GRID ─── */
+    .profile-facts { padding: 36px 0; background: var(--clr-white); }
+    .profile-facts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0;
+      border-top: 1px solid var(--clr-border-warm);
+      border-left: 1px solid var(--clr-border-warm);
+    }
+    .profile-fact {
+      padding: 22px 22px;
+      border-right: 1px solid var(--clr-border-warm);
+      border-bottom: 1px solid var(--clr-border-warm);
+      background: var(--clr-white);
+    }
+    .profile-fact-label {
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--clr-text-muted);
+      margin: 0 0 8px;
+    }
+    .profile-fact-value { font-size: 1rem; line-height: 1.55; color: var(--clr-text); margin: 0; }
+    .profile-fact-value strong { font-weight: 600; }
+    .profile-fact-value em { color: var(--clr-text-muted); font-style: italic; font-size: .9rem; }
+
+    /* ─── NOTES ─── */
+    .profile-notes {
+      padding: 56px 0;
+      background: var(--clr-cream);
+      border-top: 1px solid var(--clr-border-warm);
+    }
+    .profile-notes-hdr {
+      font-family: var(--fd, 'Cormorant Garamond', serif);
+      font-weight: 500;
+      font-size: clamp(1.7rem, 3.5vw, 2.1rem);
+      letter-spacing: -0.008em;
+      color: var(--clr-text);
+      margin: 0 0 8px;
+      text-wrap: balance;
+    }
+    .profile-notes-sub { font-size: .95rem; color: var(--clr-text-muted); margin: 0 0 32px; font-style: italic; }
+    .profile-notes-prose p {
+      font-size: 1.05rem;
+      line-height: 1.75;
+      color: var(--clr-text-2);
+      margin: 0 0 1.1em;
+      text-wrap: pretty;
+    }
+    .profile-notes-prose p:last-child { margin-bottom: 0; }
+
+    .profile-foot { font-style: italic; color: var(--clr-text-muted); font-size: .92rem; margin: 32px 0 0; }
+
+    /* ─── MOBILE ADJUSTMENTS ─── */
+    @media (max-width: 640px) {
+      .profile-hero { padding: 40px 0 36px; }
+      .profile-hero-inner { gap: 24px; justify-content: center; }
+      .profile-photo { flex: 0 0 140px; width: 140px; height: 140px; margin: 0 auto; align-self: center; }
+      .profile-hero-text { text-align: center; }
+      .profile-verified-line { text-align: left; }
+      .profile-hero-cta { display: flex; justify-content: center; }
+      .profile-facts-grid { grid-template-columns: 1fr; }
+      .profile-fact { padding: 20px 18px; }
+    }
+
+    /* ─── COOKING GALLERY ─── */
+    .profile-cooking { background: var(--clr-cream, #FCF7EE); padding: 56px 0 60px; border-top: 1px solid var(--clr-border-warm, #E8DFD0); }
+    .profile-cooking-inner { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    .profile-cooking-hdr { font-family: var(--fd, 'Cormorant Garamond', serif); font-weight: 500; font-size: clamp(1.7rem, 3.5vw, 2.1rem); letter-spacing: -0.008em; color: var(--clr-text, #1F2A24); margin: 0 0 12px; }
+    .profile-cooking-sub { font-size: 1rem; color: var(--clr-text-muted, #5A6661); line-height: 1.65; margin: 0 0 28px; max-width: 60ch; }
+    .profile-cooking-grid { display: grid; grid-template-columns: repeat(3, 1fr); align-items: start; gap: 12px; }
+    .profile-cooking-tile { margin: 0; align-self: start; border-radius: 10px; overflow: hidden; background: #EFE7D8; box-shadow: 0 1px 3px rgba(31,42,36,.08); }
+    .profile-cooking-tile img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; align-self: start; object-fit: cover; object-position: center; }
+    .profile-cooking-grid--two { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    @media (max-width: 560px) {
+      .profile-cooking-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    }
+
+    /* ─── ASK ABOUT FORM ─── */
+    .profile-ask { background: var(--clr-white, #FFFFFF); padding: 56px 0 72px; border-top: 1px solid var(--clr-border-warm, #E8DFD0); }
+    .profile-ask-inner { max-width: 560px; margin: 0 auto; padding: 0 24px; }
+    .profile-ask-kicker { display: inline-block; font-size: .72rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--clr-primary); background: var(--clr-primary-bg); padding: 4px 10px; border-radius: 4px; margin-bottom: 12px; }
+    .profile-ask-h { font-family: var(--fd, 'Cormorant Garamond', serif); font-weight: 500; font-size: clamp(1.7rem, 3.5vw, 2.1rem); letter-spacing: -0.008em; color: var(--clr-text); margin: 0 0 12px; text-wrap: balance; }
+    .profile-ask-sub { font-size: 1rem; color: var(--clr-text-muted); line-height: 1.65; margin: 0 0 28px; }
+    .ask-field { margin-bottom: 16px; }
+    .ask-field label { display: block; font-size: .85rem; font-weight: 600; color: var(--clr-text); margin-bottom: 6px; }
+    .ask-field-opt { font-weight: 400; color: var(--clr-text-muted); font-size: .8rem; }
+    .ask-field input, .ask-field textarea { width: 100%; padding: 11px 13px; font-size: .98rem; font-family: inherit; color: var(--clr-text); background: var(--clr-white, #FFFFFF); border: 1px solid var(--clr-border, #E8E2D4); border-radius: 6px; transition: border-color .15s; }
+    .ask-field input:focus, .ask-field textarea:focus { outline: none; border-color: var(--clr-primary); }
+    .ask-field textarea { resize: vertical; min-height: 80px; }
+    .ask-submit { width: 100%; margin-top: 4px; }
+    .ask-foot-note { font-size: .82rem; color: var(--clr-text-muted); margin: 14px 0 0; line-height: 1.55; }
+    .ask-success, .ask-error { background: var(--clr-primary-bg); border-left: 3px solid var(--clr-primary); padding: 16px 18px; border-radius: 0 8px 8px 0; margin-top: 12px; }
+    .ask-error { background: #FFF0EB; border-left-color: #E8825C; }
+    .ask-success p, .ask-error p { margin: 0; color: var(--clr-text-2); line-height: 1.6; }
+
+    /* ─── Completed Contracts badge (terracotta, outlined) ─── */
+    .tsig--comp {
+      background: #FFFFFF;
+      border: 1px solid #C66740;
+      color: #9C4A22;
+    }
+    .psig--comp { border-left-color: #C66740; }
+  </style>
+</head>
+<body class="profile-page">
+
+<header class="site-header" id="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="logo">
+      <div class="logo-mark" aria-hidden="true"><span class="logo-hc">hc</span></div>
+      <span class="logo-text">Helper<strong>Circle</strong></span>
+    </a>
+    <nav class="site-nav" id="site-nav">
+      <a href="browse.html" class="nav-a">Meet Helpers</a>
+      <a href="refer.html" class="nav-a">Refer a Helper</a>
+      <a href="index.html#how" class="nav-a">How It Works</a>
+      <a href="faq.html" class="nav-a">FAQ</a>
+      <a href="mailto:hello@helpercircle.sg" class="nav-a">Contact</a>
+    </nav>
+    <a href="refer.html" class="btn btn-green btn-sm hdr-cta">Refer a Helper</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<section class="profile-hero">
+  <div class="profile-wrap">
+    <div class="profile-hero-inner">
+
+      <img class="profile-photo" src="images/lalthangpuii.jpeg" alt="Lalthangpuii" width="180" height="180" loading="eager"/>
+
+      <div class="profile-hero-text">
+        <h1 class="profile-name">Lalthangpuii</h1>
+        <p class="profile-descriptor">Indian &middot; 40 &middot; Household, Chinese home cooking &amp;&nbsp;pets</p>
+
+        <p class="profile-verified-line">
+          <strong>Nearly three years with the family she is with&nbsp;now</strong> &mdash; a two-year contract served in full and then&nbsp;renewed, confirmed against her MOM employment&nbsp;record. She cooks Chinese home&nbsp;food, keeps a rabbit and a parrot, and spent three months caring for two grandparents recovering from&nbsp;surgery.
+        </p>
+
+        <div class="profile-hero-cta">
+          <a href="#ask" class="btn btn-green">Ask about Lalthangpuii</a>
+          <span class="profile-hero-cta-meta">Transfer &middot; early January&nbsp;2027</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="profile-trust">
+  <div class="profile-wrap">
+    <p class="profile-section-label">Trust signals</p>
+    <div class="psig psig--comp">
+      <span class="tsig tsig--comp"><span class="tsig-mark" aria-hidden="true">&#9989;</span> Completed Contracts</span>
+      <ul class="psig-list">
+        <li><strong>Two years and eleven months with her current&nbsp;family</strong>, January&nbsp;2024 to&nbsp;now &mdash; a two-year contract served in full and then <strong>renewed</strong></li>
+        <li><strong>It is the longest placement on her&nbsp;record</strong>, and the only contract she has carried to its&nbsp;end. The rest of her record is shorter, and we have set all of it out&nbsp;below</li>
+        <li><strong>Cooking, general household and pets</strong> on her current&nbsp;registration &mdash; and pets on the two&nbsp;before&nbsp;it</li>
+        <li><strong>Four and a half years in Singapore in&nbsp;all</strong>, in two chapters &mdash; two years from&nbsp;2015, and two and a half years from&nbsp;2023</li>
+      </ul>
+      <p class="psig-note">This signal is about contracts served to their&nbsp;end, confirmed against the employment records we&nbsp;reviewed. It does not carry a personal recommendation from an&nbsp;employer.</p>
+    </div>
+  </div>
+</section>
+
+<section class="profile-glance">
+  <div class="profile-wrap">
+    <p class="profile-section-label">At a glance</p>
+    <div class="profile-chips">
+      <span class="profile-chip">Contract served and&nbsp;renewed</span>
+      <span class="profile-chip">Nearly three years, one&nbsp;family</span>
+      <span class="profile-chip">Chinese home&nbsp;cooking</span>
+      <span class="profile-chip">A rabbit and a&nbsp;parrot</span>
+      <span class="profile-chip">Elderly care for a&nbsp;season</span>
+      <span class="profile-chip">Transfer early&nbsp;January</span>
+    </div>
+  </div>
+</section>
+
+<section class="profile-facts">
+  <div class="profile-wrap">
+    <p class="profile-section-label">The essentials</p>
+    <div class="profile-facts-grid">
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">Available from</p>
+        <p class="profile-fact-value"><strong>The first week of January&nbsp;2027</strong>, and the transfer needs to be settled by&nbsp;then. A transfer within&nbsp;Singapore, so no overseas hiring&nbsp;costs and no waiting for a&nbsp;flight.</p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">Nearly three years, one family</p>
+        <p class="profile-fact-value"><strong>January&nbsp;2024 to&nbsp;now</strong> &mdash; a two-person household in a three-room&nbsp;flat, on one unbroken&nbsp;registration. <strong>Two years served, then&nbsp;renewed</strong>, and she is eleven months into the&nbsp;renewal. That renewal is the strongest thing on this&nbsp;page: the family chose to keep&nbsp;her.</p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">Why she is available</p>
+        <p class="profile-fact-value">The household she is in now <strong>no longer needs a full-time&nbsp;helper.</strong> Her contract has run past its full&nbsp;term, and she is looking for her next&nbsp;family.</p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">Her household now</p>
+        <p class="profile-fact-value">A mother on her own and <strong>her son, eleven</strong>, in a three-room&nbsp;flat. Everything in the&nbsp;house is&nbsp;hers &mdash; the&nbsp;cooking, the&nbsp;cleaning, the&nbsp;laundry, the animals and the boy&rsquo;s&nbsp;day.</p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">Elderly care, for a season</p>
+        <p class="profile-fact-value">In late&nbsp;2025 she took on <strong>two grandparents recovering from&nbsp;surgery</strong>, for two to three&nbsp;months, while the rest of the family went out to&nbsp;work. <strong>Real experience, but a short&nbsp;stretch of&nbsp;it</strong> &mdash; not an elderly placement on her&nbsp;record, and we would rather you knew which was&nbsp;which.</p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">A rabbit and a parrot</p>
+        <p class="profile-fact-value"><strong>Pets are on three of her&nbsp;registrations</strong>, including the one she holds&nbsp;now &mdash; a rabbit and a parrot in the house&nbsp;today. Unusual&nbsp;animals, looked after daily for nearly three&nbsp;years.</p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">Cooking</p>
+        <p class="profile-fact-value"><strong>Chinese home&nbsp;food</strong> is what she does&nbsp;well &mdash; ABC&nbsp;soup, herbal chicken and pork&nbsp;soup, pork rib&nbsp;soup, steamed fish and&nbsp;eggs, fried&nbsp;rice, fried&nbsp;noodles, noodle&nbsp;soup, pork and chicken&nbsp;porridge. Also roast&nbsp;chicken, fried&nbsp;chicken, stews, pasta and&nbsp;spaghetti. <strong>She follows a recipe from&nbsp;video and is willing to learn new&nbsp;dishes.</strong></p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">What she does not cook</p>
+        <p class="profile-fact-value">We would rather be&nbsp;plain. <strong>Indian food is not something she can&nbsp;cook</strong>, and she says so&nbsp;herself &mdash; a previous household tried to teach her and it did not&nbsp;take. A family who want Indian cooking should look&nbsp;elsewhere.</p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">Where she is from</p>
+        <p class="profile-fact-value">From <strong>Mizoram, in north-east&nbsp;India</strong> &mdash; which is why her cooking is Chinese rather than&nbsp;Indian, and why she speaks <strong>Mizo and simple&nbsp;English</strong> rather than an Indian&nbsp;language. Schooling to higher secondary&nbsp;level.</p>
+      </div>
+
+      <div class="profile-fact">
+        <p class="profile-fact-label">Best fit</p>
+        <p class="profile-fact-value">A household that wants <strong>Chinese home cooking and the house kept&nbsp;properly</strong>, with <strong>school-age children rather than&nbsp;babies</strong>, and pets of any&nbsp;kind. An elderly parent is within her&nbsp;reach &mdash; she has done three months of&nbsp;it &mdash; though not as the whole of the&nbsp;job.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="profile-notes">
+  <div class="profile-wrap">
+    <h2 class="profile-notes-hdr">Her&nbsp;record</h2>
+    <p class="profile-notes-sub">Five households, in two chapters, as they appear on her MOM employment&nbsp;record.</p>
+
+    <div class="profile-notes-prose">
+      <p><strong>November&nbsp;2015 to March&nbsp;2016 &mdash; four&nbsp;months.</strong> A household of&nbsp;four in a five-room&nbsp;flat. Her first placement in&nbsp;Singapore.</p>
+
+      <p><strong>March&nbsp;2016 to October&nbsp;2017 &mdash; one year and eight&nbsp;months.</strong> A household of&nbsp;five in a five-room&nbsp;flat, three generations under one&nbsp;roof, with a one-year-old in her&nbsp;care.</p>
+
+      <p><strong>Then nearly six years away from&nbsp;Singapore</strong>, before she returned in June&nbsp;2023.</p>
+
+      <p><strong>June to July&nbsp;2023 &mdash; six&nbsp;weeks.</strong> A household of&nbsp;three in a private&nbsp;apartment, registered for&nbsp;cooking, general&nbsp;household and the care of a&nbsp;toddler.</p>
+
+      <p><strong>July&nbsp;2023 to January&nbsp;2024 &mdash; six&nbsp;months.</strong> A household of&nbsp;three in a private&nbsp;apartment, registered for&nbsp;cooking, general&nbsp;household, pets and the care of a&nbsp;child &mdash; the school run both&nbsp;ways.</p>
+
+      <p><strong>January&nbsp;2024 to&nbsp;now &mdash; two years and eleven&nbsp;months.</strong> A two-person household in a three-room&nbsp;flat, registered for&nbsp;cooking, general&nbsp;household and&nbsp;pets. <strong>Two years served in full, then&nbsp;renewed.</strong></p>
+
+      <p><strong>What to make of&nbsp;it.</strong> Her 2023 was&nbsp;unsettled &mdash; two households in seven&nbsp;months. What came after it was not: <strong>nearly three years in one&nbsp;home</strong>, a contract carried to its end and a family who renewed&nbsp;her. That is the part of the record that shows what she is like once a household&nbsp;suits&nbsp;her.</p>
+    </div>
+
+    <p class="profile-foot">Her employment record is available to interested&nbsp;families, with her&nbsp;consent.</p>
+
+  </div>
+</section>
+
+<section class="profile-ask" id="ask">
+  <div class="profile-ask-inner">
+    <span class="profile-ask-kicker">Interested?</span>
+    <h2 class="profile-ask-h">Ask about Lalthangpuii</h2>
+    <p class="profile-ask-sub">Tell us a little about your household and we&rsquo;ll be in touch within 1&ndash;2 business&nbsp;days. We&rsquo;ll only move forward if it feels like a genuine&nbsp;fit.</p>
+    <form id="form-ask" action="https://formspree.io/f/mredjvwg" method="POST">
+      <input type="hidden" name="helper-name" value="Lalthangpuii"/>
+      <input type="hidden" name="_subject" value="Helper Circle — Interest in Lalthangpuii"/>
+      <div class="ask-field"><label for="ask-name">Your name</label><input type="text" id="ask-name" name="name" required placeholder="Jane Tan" autocomplete="name"/></div>
+      <div class="ask-field"><label for="ask-email">Email</label><input type="email" id="ask-email" name="email" required placeholder="you@email.com" autocomplete="email"/></div>
+      <div class="ask-field"><label for="ask-phone">Phone <span class="ask-field-opt">(optional, but helps)</span></label><input type="tel" id="ask-phone" name="phone" placeholder="+65 9123 4567" autocomplete="tel"/></div>
+      <div class="ask-field"><label for="ask-household">Briefly, your household</label><textarea id="ask-household" name="household" rows="3" required placeholder="Who lives at home, how old the children are, what a typical day looks like&hellip;"></textarea></div>
+      <div class="ask-field"><label for="ask-why">Why Lalthangpuii? <span class="ask-field-opt">(optional)</span></label><textarea id="ask-why" name="why" rows="2" placeholder="What stood out, what you&rsquo;re hoping for&hellip;"></textarea></div>
+      <button type="submit" class="btn btn-green ask-submit">Send to Helper Circle</button>
+      <p class="ask-foot-note">We read every message personally. If Lalthangpuii seems like a fit for your household, we&rsquo;ll set up a short call to talk through the next&nbsp;step.</p>
+      <div class="ask-success" hidden><p>Thank you. We&rsquo;ve received your note and will be in touch within 1&ndash;2 business&nbsp;days.</p></div>
+      <div class="ask-error" hidden><p>Something didn&rsquo;t go through. Please try again, or email <a href="mailto:hello@helpercircle.sg">hello@helpercircle.sg</a>&nbsp;directly.</p></div>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-inner">
+      <p class="footer-heart">Started by a Singapore family who knew there had to be a better&nbsp;way.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="browse.html">Meet Helpers</a><span class="footer-nav-sep">·</span>
+        <a href="refer.html">Refer a Helper</a><span class="footer-nav-sep">·</span>
+        <a href="index.html#how">How It Works</a><span class="footer-nav-sep">·</span>
+        <a href="faq.html">FAQ</a><span class="footer-nav-sep">·</span>
+        <a href="mailto:hello@helpercircle.sg">Contact</a>
+      </nav>
+      <p class="footer-aside"><a href="for-families.html">For families saying goodbye to a helper &rarr;</a></p>
+      <div class="footer-legal-strip"><span>© <span id="year"></span> Helper Circle · Singapore</span><span class="footer-nav-sep">·</span><a href="mailto:hello@helpercircle.sg">hello@helpercircle.sg</a></div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+(function () {
+  var form = document.getElementById('form-ask'); if (!form) return;
+  var submitBtn = form.querySelector('button[type="submit"]'), successEl = form.querySelector('.ask-success'),
+      errorEl = form.querySelector('.ask-error'), fields = form.querySelectorAll('.ask-field'), noteEl = form.querySelector('.ask-foot-note');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (submitBtn) { submitBtn.disabled = true; submitBtn.dataset.originalText = submitBtn.textContent; submitBtn.textContent = 'Sending…'; }
+    if (errorEl) errorEl.hidden = true;
+    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { 'Accept': 'application/json' } })
+      .then(function (res) { if (res.ok) { fields.forEach(function (f){f.style.display='none';}); if(submitBtn)submitBtn.style.display='none'; if(noteEl)noteEl.style.display='none'; if(successEl)successEl.hidden=false; } else { throw new Error('fail'); } })
+      .catch(function () { if(errorEl)errorEl.hidden=false; if(submitBtn){submitBtn.disabled=false;submitBtn.textContent=submitBtn.dataset.originalText||'Send to Helper Circle';} });
+  });
+})();
+</script>
+<script>var y=document.getElementById('year');if(y){y.textContent=new Date().getFullYear();}</script>
+</body>
+</html>

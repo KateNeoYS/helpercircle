@@ -34,6 +34,30 @@
    ════════════════════════════════════════════════════════════ */
 window.HELPERS = [
   {
+    id: "sulis",
+    name: "Sulis",
+    initial: "T.",
+    status: "available",
+    statusLabel: "Available&nbsp;now",
+    availFrom: "2026-12-27",
+    line: "Indonesian &middot; 44 &middot; Babies, cooking &amp; the whole&nbsp;household",
+    summary: "Two contracts served in full, one of them renewed by the family who held it \u2014 six years in Singapore with no gap between her three households. Two babies taken from around three months, a dog she carried on her own after a second helper left, and a cook who does Malay and Indian food as well as Chinese.",
+    referredBy: "",
+    signal: "completed",
+    quote: "",
+    quoteCite: "",
+    nationality: "Indonesian",
+    yearsSG: "Since November 2020",
+    bestFit: "A family with a baby or small children who would also like the cooking done properly \u2014 Malay and Indian households in particular, which few helpers can cook for. A grandparent at home is no obstacle, nor is a dog, and she has run a full house on her own",
+    strengths: ["Two contracts served in full", "Babies from three months", "Malay, Indian &amp; Chinese cooking"],
+    skills: ["Infant Care", "Child Care", "Cooking", "Housekeeping", "Elderly Care", "Pets"],
+    age: 44,
+    salary: "",
+    availability: "transfer",
+    photo: "images/sulis.jpeg",
+    profile: "profile-sulis.html"
+  },
+  {
     id: "lorelie",
     name: "Lorelie",
     initial: "",

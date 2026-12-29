@@ -34,6 +34,30 @@
    ════════════════════════════════════════════════════════════ */
 window.HELPERS = [
   {
+    id: "sambie",
+    name: "Sambie",
+    initial: "B.",
+    status: "available",
+    statusLabel: "Transfer &middot; April&nbsp;2027",
+    availFrom: "2027-04-07",
+    line: "Filipino &middot; 38 &middot; Young children, cooking &amp;&nbsp;household",
+    summary: "Two Singapore households since 2023, and she will have served both contracts to their full term \u2014 the first completed in April 2025, the second completing in April 2027, which is when she moves. No gap between them. Two young children in each house, with infant, toddler and child care on her first registration.",
+    referredBy: "",
+    signal: "completed",
+    quote: "",
+    quoteCite: "",
+    nationality: "Filipino",
+    yearsSG: "Since April 2023",
+    bestFit: "A family with young children \u2014 four years of two-to-six-year-olds without a break, and a baby on her first registration. She sees contracts out, which is the thing families with small children most want to know",
+    strengths: ["Two contracts served to term", "Babies through to six", "Three years, no gaps"],
+    skills: ["Infant Care", "Child Care", "Cooking", "Housekeeping"],
+    age: 38,
+    salary: "",
+    availability: "transfer",
+    photo: "images/sambie.jpeg",
+    profile: "profile-sambie.html"
+  },
+  {
     id: "anna",
     name: "Anna",
     initial: "A.",
